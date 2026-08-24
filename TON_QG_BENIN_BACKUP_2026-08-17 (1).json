@@ -1,0 +1,806 @@
+{
+  "settings": {
+    "brandName": "TON QG",
+    "tagline": "Bien plus qu’un service. Votre quotidien, notre mission.",
+    "subtagline": "Livraison, automobile, restauration, vêtements et services : retrouvez votre quotidien au même endroit.",
+    "whatsappNumber": "0190934626",
+    "whatsappCountryCode": "229",
+    "phoneDisplay": "+229 01 90 93 46 26",
+    "email": "contact@tonqg.bj",
+    "address": "Boulevard de la Marina, Quartier Haie Vive, Cotonou — République du Bénin 🇧🇯",
+    "city": "Cotonou",
+    "country": "Bénin",
+    "hours": "Lundi au Samedi : 07h30 - 22h00 | Dimanche : 08h00 - 20h00 (Astreinte 24h/24)",
+    "currency": "FCFA",
+    "adminPin": "admin2026",
+    "instagram": "https://instagram.com/tonqg_benin",
+    "facebook": "https://facebook.com/tonqg.benin",
+    "tiktok": "https://tiktok.com/@tonqg_benin",
+    "linkedin": "https://linkedin.com/company/ton-qg-benin",
+    "geoCoords": {
+      "lat": 6.3532,
+      "lng": 2.3985
+    },
+    "heroMedia": [
+      {
+        "id": "hero-1",
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1920&q=85",
+        "title": "Flotte Logistique & Coursiers d'Élite à Cotonou",
+        "subtitle": "Acheminement express et suivi interactif en direct dans tout le Grand Cotonou."
+      },
+      {
+        "id": "hero-2",
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=85",
+        "title": "Automobile de Prestige — Vente & Location",
+        "subtitle": "Véhicules sélectionnés, garantis et prêts à rouler sur les routes du Bénin."
+      },
+      {
+        "id": "hero-3",
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85",
+        "title": "Immobilier de Prestige au Cœur du Bénin",
+        "subtitle": "Villas de luxe, appartements meublés et investissements sécurisés à Cotonou."
+      }
+    ]
+  },
+  "deliveryServices": [
+    {
+      "id": "deliv-1",
+      "title": "Livraison de Colis & Plis Express",
+      "category": "Colis & Documents",
+      "description": "Acheminement sécurisé de documents confidentiels, courriers d'affaires et colis volumineux en moins de 45 minutes sur Cotonou, Calavi et environs.",
+      "basePrice": "1 500 FCFA",
+      "time": "30 - 45 min",
+      "icon": "📦",
+      "image": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Suivi GPS en temps réel",
+        "Signature électronique",
+        "Assurance valeur incluse",
+        "Courses urgentes 7j/7"
+      ],
+      "active": true
+    },
+    {
+      "id": "deliv-2",
+      "title": "Livraison E-commerce & Boutiques Mode",
+      "category": "Mode & E-commerce",
+      "description": "Solution logistique dédiée aux créateurs et boutiques en ligne au Bénin : essayage à domicile 15 min et encaissement sécurisé (MoMo / Celtiis / Espèces).",
+      "basePrice": "1 500 FCFA",
+      "time": "1h - 2h",
+      "icon": "👕",
+      "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Encaissement MoMo & Celtiis",
+        "Option essayage à domicile",
+        "Remise quotidienne des fonds",
+        "Bordereau instantané"
+      ],
+      "active": true
+    },
+    {
+      "id": "deliv-3",
+      "title": "Livraison Repas & Traiteurs Gastronomiques",
+      "category": "Restauration",
+      "description": "Caissons isothermes certifiés chauffants et réfrigérants pour préserver la fraîcheur et la température exacte de vos spécialités culinaires.",
+      "basePrice": "1 000 FCFA",
+      "time": "20 - 35 min",
+      "icon": "🍽️",
+      "image": "https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Caissons isothermes aux normes",
+        "Zéro renversement garanti",
+        "Priorité fraîcheur express",
+        "Suivi en direct du livreur"
+      ],
+      "active": true
+    },
+    {
+      "id": "deliv-4",
+      "title": "Courses, Achats & Commissions Express",
+      "category": "Commissions",
+      "description": "Besoin urgent à la pharmacie de garde, au supermarché, ou pour récupérer un pli administratif ? Nos coursiers dédiés gèrent tout pour vous.",
+      "basePrice": "2 000 FCFA",
+      "time": "Sur mesure",
+      "icon": "🛒",
+      "image": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Avance de fonds possible",
+        "Ticket de caisse remis",
+        "Disponible jour & nuit",
+        "Service sur mesure"
+      ],
+      "active": true
+    },
+    {
+      "id": "deliv-5",
+      "title": "Fret Urbain & Transport de Marchandises",
+      "category": "Gros Volume",
+      "description": "Flotte de camionnettes et utilitaires pour le transport de marchandises commerciales, matériels événementiels et déménagements légers à travers le Bénin.",
+      "basePrice": "15 000 FCFA",
+      "time": "Sur planning",
+      "icon": "🚚",
+      "image": "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Équipe de manutentionnaires",
+        "Trajets interurbains Cotonou-Porto-Novo-Parakou",
+        "Véhicules capitonnés",
+        "Facturation pro"
+      ],
+      "active": true
+    }
+  ],
+  "activeTrackings": [
+    {
+      "trackingNumber": "TQG-2026-00001",
+      "customerName": "Cabinet Juridique & Conseil Bénin",
+      "customerPhone": "+229 97 12 34 56",
+      "packageType": "Dossier d'Appel d'Offres Scellé (Confidentiel)",
+      "fromAddress": "Ganhi, Boulevard Steinmetz, Cotonou",
+      "toAddress": "Haie Vive, Rue 390, Cotonou",
+      "fromCoords": [
+        6.365,
+        2.435
+      ],
+      "toCoords": [
+        6.3532,
+        2.3985
+      ],
+      "courierCoords": [
+        6.3585,
+        2.414
+      ],
+      "status": "En cours de livraison",
+      "statusIndex": 4,
+      "courierName": "Patrice AGBON",
+      "courierPhone": "+229 96 44 22 11",
+      "courierVehicle": "Moto Yamaha YBR 125 — Plaque TQG-08",
+      "eta": "15:25",
+      "createdAt": "17 Août 2026 à 14:15",
+      "updatedAt": "17 Août 2026 à 15:10",
+      "steps": [
+        {
+          "title": "Commande reçue",
+          "time": "14:15",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Demande enregistrée au centre de dispatching TON QG Ganhi."
+        },
+        {
+          "title": "Colis récupéré",
+          "time": "14:30",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Le coursier Patrice A. a pris en charge le pli scellé chez l'expéditeur."
+        },
+        {
+          "title": "En transit",
+          "time": "14:48",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Acheminement sécurisé via le Boulevard de la Marina."
+        },
+        {
+          "title": "Arrivé au centre",
+          "time": "15:02",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Contrôle d'intégrité et scan rapide au HUB Cadjehoun."
+        },
+        {
+          "title": "En cours de livraison",
+          "time": "15:10",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Le coursier est en route finale vers votre adresse à Haie Vive (à 5 min)."
+        },
+        {
+          "title": "Livré",
+          "time": "En attente",
+          "date": "--",
+          "done": false,
+          "desc": "Remise en mains propres avec signature électronique sécurisée."
+        }
+      ],
+      "notes": "Contacter le réceptionniste au rez-de-chaussée à l'arrivée."
+    },
+    {
+      "trackingNumber": "TQG-2026-00002",
+      "customerName": "Boutique Prestige Wax & Lin",
+      "customerPhone": "+229 95 88 77 66",
+      "packageType": "Commande Prêt-à-Porter + Essayage à Domicile",
+      "fromAddress": "Abomey-Calavi, Carrefour IITA",
+      "toAddress": "Akpakpa PK3, Cotonou",
+      "fromCoords": [
+        6.4485,
+        2.355
+      ],
+      "toCoords": [
+        6.375,
+        2.458
+      ],
+      "courierCoords": [
+        6.382,
+        2.42
+      ],
+      "status": "Arrivé au centre",
+      "statusIndex": 3,
+      "courierName": "Moussa DOSSOU",
+      "courierPhone": "+229 94 33 22 11",
+      "courierVehicle": "Moto Honda Ace 125 — Plaque TQG-14",
+      "eta": "16:15",
+      "createdAt": "17 Août 2026 à 13:40",
+      "updatedAt": "17 Août 2026 à 14:55",
+      "steps": [
+        {
+          "title": "Commande reçue",
+          "time": "13:40",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Commande transmise par la créatrice de mode."
+        },
+        {
+          "title": "Colis récupéré",
+          "time": "14:10",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Articles récupérés sous housse de protection à Calavi."
+        },
+        {
+          "title": "En transit",
+          "time": "14:35",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Transit interurbain fluide vers Cotonou."
+        },
+        {
+          "title": "Arrivé au centre",
+          "time": "14:55",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Préparation pour la tournée secteur Akpakpa."
+        },
+        {
+          "title": "En cours de livraison",
+          "time": "En attente",
+          "date": "--",
+          "done": false,
+          "desc": "Départ imminent du livreur avec terminal MoMo."
+        },
+        {
+          "title": "Livré",
+          "time": "En attente",
+          "date": "--",
+          "done": false,
+          "desc": "Essayage 15 min & encaissement final."
+        }
+      ],
+      "notes": "Prévoir monnaie sur 20 000 FCFA ou paiement MoMo."
+    },
+    {
+      "trackingNumber": "TQG-2026-00003",
+      "customerName": "Dr. KOUASSI Florent",
+      "customerPhone": "+229 97 00 11 22",
+      "packageType": "Menu Gastronomique Traiteur & Spécialités Chaudes",
+      "fromAddress": "Fidjrossè Plage, Cotonou",
+      "toAddress": "Cadjehoun, Cotonou",
+      "fromCoords": [
+        6.357,
+        2.372
+      ],
+      "toCoords": [
+        6.361,
+        2.408
+      ],
+      "courierCoords": [
+        6.361,
+        2.408
+      ],
+      "status": "Livré",
+      "statusIndex": 5,
+      "courierName": "Rodrigue TOSSOU",
+      "courierPhone": "+229 96 11 00 99",
+      "courierVehicle": "Scooter Isotherme QG #03",
+      "eta": "Livré à 13:20",
+      "createdAt": "17 Août 2026 à 12:45",
+      "updatedAt": "17 Août 2026 à 13:20",
+      "steps": [
+        {
+          "title": "Commande reçue",
+          "time": "12:45",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Sortie de cuisine au restaurant partenaire."
+        },
+        {
+          "title": "Colis récupéré",
+          "time": "12:55",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Placé dans le caisson chauffant 65°C."
+        },
+        {
+          "title": "En transit",
+          "time": "13:05",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Trajet direct vers Cadjehoun."
+        },
+        {
+          "title": "Arrivé au centre",
+          "time": "13:10",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Validation point relais express."
+        },
+        {
+          "title": "En cours de livraison",
+          "time": "13:15",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Présentation à l'entrée de la résidence."
+        },
+        {
+          "title": "Livré",
+          "time": "13:20",
+          "date": "17 Août 2026",
+          "done": true,
+          "desc": "Livraison effectuée avec succès au destinataire."
+        }
+      ],
+      "notes": "Commande terminée avec mention 5 étoiles."
+    }
+  ],
+  "carsSale": [],
+  "carsRental": [],
+  "realEstate": [],
+  "restaurant": [
+    {
+      "id": "resto-1",
+      "name": "Daurade Royale Braisée à la Cotonou & Alloco Croustillant",
+      "category": "Spécialités",
+      "price": 6500,
+      "priceFormatted": "6 500 FCFA",
+      "description": "Poisson frais pêché du jour mariné aux épices secrètes du chef, grillé à la braise de charbon de bois naturel, servi avec alloco doré, oignons confits, piment vert maison et atassi ou frites.",
+      "prepTime": "25 - 35 min",
+      "status": "Disponible",
+      "badge": "INCONTOURNABLE",
+      "image": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=800&q=80",
+      "videoUrl": "",
+      "ingredients": [
+        "Daurade fraîche de l'Atlantique",
+        "Banane plantain mûre (Alloco)",
+        "Marinade secrète QG",
+        "Piment vert doux",
+        "Oignons rouges sautés"
+      ],
+      "pairing": "Parfait avec un Jus d'Ananas Pain de Sucre d'Allada glacé."
+    },
+    {
+      "id": "resto-2",
+      "name": "Tchigan d'Agouti Cuisiné aux Épices Royales & Piron Rouge",
+      "category": "Spécialités",
+      "price": 8000,
+      "priceFormatted": "8 000 FCFA",
+      "description": "Plat noble et emblématique de la haute gastronomie béninoise. Viande de brousse sélectionnée, mijotée lentement dans une sauce riche aux herbes aromatiques, accompagnée d'un piron rouge onctueux.",
+      "prepTime": "30 min",
+      "status": "Disponible",
+      "badge": "TERROIR D'EXCEPTION",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+      "videoUrl": "",
+      "ingredients": [
+        "Viande d'agouti sélectionnée",
+        "Farine de manioc (Gari de qualité)",
+        "Tomates fraîches & épices traditionnelles",
+        "Huile rouge pure"
+      ],
+      "pairing": "Boisson artisanale locale ou vin rouge corsé."
+    },
+    {
+      "id": "resto-3",
+      "name": "Filet de Bœuf Mariné & Écrasé d'Igname aux Herbes",
+      "category": "Plats",
+      "price": 9500,
+      "priceFormatted": "9 500 FCFA",
+      "description": "Tendre cœur de filet de bœuf cuit à la perfection selon votre préférence (saignant, à point, bien cuit), nappé d'un jus corsé au poivre sauvage et purée d'igname locale au beurre persillé.",
+      "prepTime": "20 - 30 min",
+      "status": "Disponible",
+      "badge": "CHEF SIGNATURE",
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=80",
+      "videoUrl": "",
+      "ingredients": [
+        "Filet de bœuf de premier choix",
+        "Igname du centre Bénin",
+        "Beurre doux fermier & persil frais",
+        "Réduction de jus de viande"
+      ],
+      "pairing": "Grand Cru Saint-Émilion ou cocktail Signature QG."
+    },
+    {
+      "id": "resto-4",
+      "name": "Menu Découverte Gourmand QG (Entrée + Plat + Dessert)",
+      "category": "Menus",
+      "price": 15000,
+      "priceFormatted": "15 000 FCFA",
+      "description": "Formule complète incluant une entrée fraîcheur (Salade d'avocat crevettes de Grand-Popo), un plat au choix (Grillade ou Spécialité) et un dessert raffiné (Carpaccio d'ananas au miel et glace vanille de Madagascar).",
+      "prepTime": "Servi en continu",
+      "status": "Disponible",
+      "badge": "MENU COMPLET",
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "videoUrl": "",
+      "ingredients": [
+        "Menu 3 temps",
+        "Produits frais du marché local",
+        "Pain artisanal inclus",
+        "Eau minérale 50cl offerte"
+      ],
+      "pairing": "Formule accords mets & boissons disponible."
+    },
+    {
+      "id": "resto-5",
+      "name": "Jus Naturel d'Ananas Pain de Sucre d'Allada Pur Fruit (1L)",
+      "category": "Boissons",
+      "price": 2500,
+      "priceFormatted": "2 500 FCFA",
+      "description": "Pressé à froid sans ajout de sucre ni conservateur à partir des célèbres ananas Pain de Sucre du plateau d'Allada au Bénin. Douceur naturelle et fraîcheur intense garantie.",
+      "prepTime": "Instantané",
+      "status": "Disponible",
+      "badge": "100% PUR FRUIT",
+      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=800&q=80",
+      "videoUrl": "",
+      "ingredients": [
+        "100% Ananas Pain de Sucre d'Allada",
+        "Sans eau ajoutée",
+        "Sans sucre raffiné",
+        "Bouteille en verre scellée"
+      ],
+      "pairing": "À déguster très frais."
+    }
+  ],
+  "fashion": [
+    {
+      "id": "fash-1",
+      "name": "Ensemble Chemise & Pantalon en Lin Pur Brodé — TON QG Collection",
+      "category": "Vêtements Homme",
+      "price": 38000,
+      "priceFormatted": "38 000 FCFA",
+      "description": "Coupe contemporaine confectionnée dans un lin respirant de premier choix avec broderies géométriques discrètes sur le col et les poignets. Idéal pour les cérémonies, dîners et le climat chaud de Cotonou.",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blanc Cassé",
+        "Bleu Nuit",
+        "Terracotta Ochre"
+      ],
+      "status": "Disponible",
+      "badge": "CRÉATION ORIGINALE",
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "videoUrl": "",
+      "materials": "100% Lin naturel européen tissé haute densité",
+      "stock": 12
+    },
+    {
+      "id": "fash-2",
+      "name": "Robe Longue Soie & Détails Wax Vlisco Haute Couture",
+      "category": "Vêtements Femme",
+      "price": 45000,
+      "priceFormatted": "45 000 FCFA",
+      "description": "Élégance intemporelle fusionnant la fluidité de la soie et des empiècements en véritable Wax hollandais haut de gamme. Silhouette élancée, dos croisé subtil et finitions haute couture.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Bleu Roi & Or",
+        "Émeraude & Terracotta"
+      ],
+      "status": "Disponible",
+      "badge": "HAUTE COUTURE",
+      "images": [
+        "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "videoUrl": "",
+      "materials": "Soie fluide & Coton Wax supérieur",
+      "stock": 8
+    },
+    {
+      "id": "fash-3",
+      "name": "Montre Chronographe Prestige « Obsidian & Or » — Édition QG",
+      "category": "Montres & Accessoires",
+      "price": 65000,
+      "priceFormatted": "65 000 FCFA",
+      "description": "Boîtier en acier inoxydable 316L finition PVD noir mat, index dorés, verre saphir inrayable et bracelet en cuir véritable cousu main. Étanche 5 ATM.",
+      "sizes": [
+        "Taille Unique (Ajustable)"
+      ],
+      "colors": [
+        "Noir & Or Champagne",
+        "Argent & Cuir Brun"
+      ],
+      "status": "Disponible",
+      "badge": "ÉDITION LIMITÉE",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "videoUrl": "",
+      "materials": "Acier 316L, Verre Saphir & Cuir Véritable",
+      "stock": 5
+    },
+    {
+      "id": "fash-4",
+      "name": "Mocassins Cuir Artisanal Cousu Main",
+      "category": "Chaussures",
+      "price": 32000,
+      "priceFormatted": "32 000 FCFA",
+      "description": "Souplesse absolue et confort d'exception. Cuir pleine fleur tanné avec soin, semelle antidérapante ergonomique.",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        "Marron Chocolat",
+        "Noir Profond"
+      ],
+      "status": "Disponible",
+      "badge": "CUIR VÉRITABLE",
+      "images": [
+        "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80"
+      ],
+      "videoUrl": "",
+      "materials": "Cuir pleine fleur",
+      "stock": 10
+    }
+  ],
+  "customServices": [
+    {
+      "id": "multi-1",
+      "title": "Conciergerie Privée & Gestion de Séjour VIP",
+      "category": "Conciergerie",
+      "description": "Accueil personnalisé à l'Aéroport International de Cotonou, réservation de suites et résidences de standing, mise à disposition de véhicules avec chauffeurs d'élite, réservations de tables et sécurité rapprochée discrète.",
+      "basePrice": "Sur Devis Personnalisé",
+      "status": "Disponible",
+      "icon": "👑",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Accueil coupe-file aéroport",
+        "Majordome & Assistant dédié",
+        "Sécurité & Discrétion totale",
+        "Accès exclusif aux meilleurs lieux"
+      ],
+      "active": true
+    },
+    {
+      "id": "multi-2",
+      "title": "Assistance Administrative & Dédouanement Portuaire Cotonou",
+      "category": "Formalités & Affaires",
+      "description": "Accompagnement rapide et rigoureux pour le suivi de vos dossiers administratifs au Bénin, dédouanement de conteneurs au Port Autonome de Cotonou, immatriculations et légalisations.",
+      "basePrice": "Sur Étude de Dossier",
+      "status": "Disponible",
+      "icon": "📄",
+      "image": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Connaissance des rouages du Port de Cotonou",
+        "Gain de temps précieux",
+        "Transparence tarifaire",
+        "Rapports d'avancement"
+      ],
+      "active": true
+    },
+    {
+      "id": "multi-3",
+      "title": "Logistique Événementielle & Réceptions de Prestige",
+      "category": "Événementiel",
+      "description": "Coordination logistique de vos mariages, galas d'entreprises, séminaires et lancements de produits au Bénin. Mobilier de luxe, sonorisation, éclairage architectural et service d'hôtesses.",
+      "basePrice": "À partir de 250 000 FCFA",
+      "status": "Disponible",
+      "icon": "🎉",
+      "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Scénographie moderne",
+        "Gestion complète des flux",
+        "Fournisseurs de premier rang",
+        "Supervision le jour J"
+      ],
+      "active": true
+    },
+    {
+      "id": "multi-4",
+      "title": "Detailing Automobile & Rénovation Esthétique VIP",
+      "category": "Automobile",
+      "description": "Nettoyage vapeur haute pression, polissage carrosserie céramique, pressing complet des cuirs et tissus à votre domicile ou bureau à Cotonou.",
+      "basePrice": "25 000 FCFA",
+      "status": "Disponible",
+      "icon": "✨",
+      "image": "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Équipements professionnels autonomes",
+        "Traitement déperlant céramique",
+        "Désinfection antibactérienne",
+        "Intervention à domicile"
+      ],
+      "active": true
+    }
+  ],
+  "historyMilestones": [
+    {
+      "id": "hist-1",
+      "year": "2021",
+      "title": "Naissance de TON QG à Cotonou",
+      "description": "Fondation de l'entreprise au cœur de la capitale économique béninoise avec une vision claire : apporter une réponse logistique d'une ponctualité et d'une rigueur absolue aux professionnels et particuliers de Cotonou.",
+      "icon": "🚀"
+    },
+    {
+      "id": "hist-2",
+      "year": "2022",
+      "title": "Déploiement des Premiers Services Express",
+      "description": "Mise en service d'une flotte moderne de deux-roues et de caissons isothermes. Lancement des partenariats avec les plus grandes enseignes de restauration et boutiques de mode de Haie Vive, Ganhi et Cadjehoun.",
+      "icon": "📦"
+    },
+    {
+      "id": "hist-3",
+      "year": "2023",
+      "title": "Pôle Automobile & Mobilité Premium",
+      "description": "Création du département Automobile dédié à la vente de véhicules certifiés et à la location de prestige avec chauffeurs bilingues pour les délégations internationales et voyageurs d'affaires au Bénin.",
+      "icon": "🚗"
+    },
+    {
+      "id": "hist-4",
+      "year": "2024",
+      "title": "Expansion Multiservices & Immobilier",
+      "description": "Intégration d'un portefeuille immobilier haut de gamme, de la conciergerie privée et de la marketplace lifestyle, centralisant ainsi tout le quotidien des Béninois et de la diaspora au même endroit.",
+      "icon": "🏢"
+    },
+    {
+      "id": "hist-5",
+      "year": "Aujourd'hui & Vision Future",
+      "title": "La Référence Multiservices d'Élite au Bénin",
+      "description": "Plus de 25 000 livraisons et missions réussies, un réseau étendu dans tout le Grand Cotonou, Porto-Novo et Parakou, et une plateforme technologique moderne au service de l'excellence béninoise.",
+      "icon": "🇧🇯"
+    }
+  ],
+  "partners": [
+    {
+      "id": "part-1",
+      "name": "Bénin Excellence Business",
+      "category": "Réseau d'Affaires",
+      "description": "Réseau d'entrepreneurs et de dirigeants engagés pour le rayonnement économique du Bénin.",
+      "logoText": "BÉNIN EXCELLENCE",
+      "website": "https://tonqg.bj",
+      "active": true
+    },
+    {
+      "id": "part-2",
+      "name": "Marina Hospitality Cotonou",
+      "category": "Hôtellerie & Gastronomie",
+      "description": "Partenaire privilégié pour la conciergerie et les résidences meublées haut standing.",
+      "logoText": "MARINA HOSPITALITY",
+      "website": "https://tonqg.bj",
+      "active": true
+    },
+    {
+      "id": "part-3",
+      "name": "Port Autonome de Cotonou Partners",
+      "category": "Logistique & Fret",
+      "description": "Collaboration logistique pour les flux de transit et livraisons de marchandises.",
+      "logoText": "PAC LOGISTICS",
+      "website": "https://tonqg.bj",
+      "active": true
+    },
+    {
+      "id": "part-4",
+      "name": "Maison du Textile & Créateurs Béninois",
+      "category": "Mode & Artisanat d'Art",
+      "description": "Collectif de stylistes béninois de renom diffusant leurs collections via TON QG.",
+      "logoText": "TEXTILE BÉNIN",
+      "website": "https://tonqg.bj",
+      "active": true
+    }
+  ],
+  "partnershipInquiries": [
+    {
+      "id": "part-inq-1",
+      "companyName": "Saveurs d'Abomey Traiteur",
+      "managerName": "Mme Edwige GBAGUIDI",
+      "phone": "+229 97 45 67 89",
+      "whatsapp": "+229 97 45 67 89",
+      "email": "direction@saveurs-abomey.bj",
+      "sector": "Restauration & Traiteur Événementiel",
+      "purpose": "Partenariat de livraison exclusive avec caissons isothermes TON QG",
+      "partnershipType": "Fournisseur / Partenaire Restauration",
+      "message": "Nous préparons des cocktails et déjeuners d'affaires pour les institutions à Cotonou et recherchons un partenaire logistique premium capable de garantir une ponctualité sans faille.",
+      "attachmentName": "presentation_saveurs_abomey.pdf",
+      "attachmentUrl": "",
+      "submittedAt": "16 Août 2026 à 11:20",
+      "status": "Nouveau"
+    },
+    {
+      "id": "part-inq-2",
+      "companyName": "Agence Immobilière Océan & Lagune",
+      "managerName": "M. Sylvain KOUDOU",
+      "phone": "+229 95 12 34 00",
+      "whatsapp": "+229 95 12 34 00",
+      "email": "contact@ocean-lagune.bj",
+      "sector": "Immobilier & Promotion",
+      "purpose": "Diffusion de notre portefeuille de villas de luxe sur la vitrine TON QG",
+      "partnershipType": "Partenaire Immobilier",
+      "message": "Nous souhaitons diffuser nos mandats exclusifs sur la plateforme TON QG afin de toucher votre clientèle d'affaires et la diaspora de retour au pays.",
+      "attachmentName": "",
+      "attachmentUrl": "",
+      "submittedAt": "15 Août 2026 à 16:45",
+      "status": "En cours"
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": "msg-1",
+      "fullName": "Alain MENSAH",
+      "phone": "+229 96 78 90 12",
+      "email": "a.mensah@finances.bj",
+      "subject": "Demande de cotation flotte logistique mensuelle",
+      "message": "Bonjour, notre cabinet souhaite souscrire à un forfait mensuel pour environ 40 courses de documents confidentiels par mois sur Cotonou et Calavi. Merci de nous contacter.",
+      "submittedAt": "17 Août 2026 à 09:15",
+      "status": "Non lu"
+    }
+  ],
+  "mediaLibrary": [
+    {
+      "id": "med-1",
+      "title": "Flotte Coursiers Cotonou",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1200&q=80",
+      "category": "Livraison"
+    },
+    {
+      "id": "med-2",
+      "title": "Toyota Prado Prestige Showroom",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?auto=format&fit=crop&w=1200&q=80",
+      "category": "Automobile"
+    },
+    {
+      "id": "med-3",
+      "title": "Mercedes GLE 450 AMG",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80",
+      "category": "Automobile"
+    },
+    {
+      "id": "med-4",
+      "title": "Villa Contemporaine Haie Vive",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "category": "Immobilier"
+    },
+    {
+      "id": "med-5",
+      "title": "Daurade Royale Braisée & Alloco",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=1200&q=80",
+      "category": "Restauration"
+    },
+    {
+      "id": "med-6",
+      "title": "Collection Lin & Wax QG",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=1200&q=80",
+      "category": "Mode"
+    }
+  ]
+}
